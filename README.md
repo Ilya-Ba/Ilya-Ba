@@ -1,7 +1,7 @@
 # Hi, I'm Ilya
 
 I'm a computer engineering student. I build web applications end to end, from the database to the screen, with
-.NET, React and AI coding agents.
+.NET, React and SQL Server.
 
 ## Airline Insurance Platform
 
